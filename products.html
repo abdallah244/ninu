@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG Products | Explore Innovation</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/main.css">
+    
+    <!-- Smooth Scroll (Lenis) -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
+</head>
+<body>
+
+    <nav class="navbar" id="main-nav">
+        <div class="scroll-progress" id="progress-bar"></div>
+        <div class="nav-container">
+            <div class="nav-logo" onclick="window.location.href='index.html'">
+                <svg viewBox="0 0 100 100" class="lg-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="#A50034"/>
+                    <path d="M70 50 A20 20 0 1 1 30 50 A20 20 0 1 1 70 50 M45 40 L45 60 L55 60" stroke="white" stroke-width="4" fill="none"/>
+                </svg>
+                <span class="logo-text">LG <span>Store</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="index.html#innovation">Innovation</a></li>
+                <li><a href="index.html#bento">Bento</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button id="lang-toggle" class="btn-lang" title="Switch Language">العربية</button>
+                <button id="mobile-toggle" class="mobile-menu-btn" title="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="index.html#innovation">Innovation</a></li>
+                <li><a href="index.html#bento">Bento</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="content">
+        <section class="products-hero">
+            <div class="container">
+                <h1 class="page-title">All <span>Products</span></h1>
+                <p>Explore our complete range of innovative solutions designed for you.</p>
+            </div>
+        </section>
+
+        <section class="products-grid-section">
+            <div class="container">
+                <div class="all-products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-item-card" data-id="1" data-title="LG OLED G4 Edition" data-price="2499" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$2,499</span>
+                            <h3>LG OLED G4 Edition</h3>
+                            <p>Premium Display</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-item-card" data-id="2" data-title="ThinQ Smart Hub" data-price="299" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$299</span>
+                            <h3>ThinQ Smart Hub</h3>
+                            <p>Home Automation</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-item-card" data-id="3" data-title="Ultra-Gear Monitor" data-price="899" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM (2).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.09 AM (2).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$899</span>
+                            <h3>Ultra-Gear Monitor</h3>
+                            <p>Gaming Excellence</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-item-card" data-id="4" data-title="InstaView Refrigerator" data-price="3499" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$3,499</span>
+                            <h3>InstaView Refrigerator</h3>
+                            <p>Smart Kitchen</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-item-card" data-id="5" data-title="Steam Washer" data-price="1299" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$1,299</span>
+                            <h3>Steam Washer</h3>
+                            <p>Laundry Care</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-item-card" data-id="6" data-title="DualCool Air Conditioner" data-price="799" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM (2).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.10 AM (2).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$799</span>
+                            <h3>DualCool Air Conditioner</h3>
+                            <p>Perfect Climate</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 7 -->
+                    <div class="product-item-card" data-id="7" data-title="QNED MiniLED TV" data-price="1899" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$1,899</span>
+                            <h3>QNED MiniLED TV</h3>
+                            <p>Vibrant Colors</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 8 -->
+                    <div class="product-item-card" data-id="8" data-title="Soundbar S95QR" data-price="1099" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$1,099</span>
+                            <h3>Soundbar S95QR</h3>
+                            <p>Immersive Audio</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 9 -->
+                    <div class="product-item-card" data-id="9" data-title="PuriCare Air Purifier" data-price="499" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (2).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (2).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$499</span>
+                            <h3>PuriCare Air Purifier</h3>
+                            <p>Clean Air</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 10 -->
+                    <div class="product-item-card" data-id="10" data-title="Styler Clothing Care" data-price="1599" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (3).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.11 AM (3).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$1,599</span>
+                            <h3>Styler Clothing Care</h3>
+                            <p>Refresh System</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 11 -->
+                    <div class="product-item-card" data-id="11" data-title="CordZero Vacuum" data-price="699" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$699</span>
+                            <h3>CordZero Vacuum</h3>
+                            <p>Powerful Cleaning</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 12 -->
+                    <div class="product-item-card" data-id="12" data-title="NeoChef Microwave" data-price="249" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$249</span>
+                            <h3>NeoChef Microwave</h3>
+                            <p>Fast Cooking</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 13 -->
+                    <div class="product-item-card" data-id="13" data-title="QuadWash Dishwasher" data-price="999" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (2).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (2).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$999</span>
+                            <h3>QuadWash Dishwasher</h3>
+                            <p>Spotless Results</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 14 -->
+                    <div class="product-item-card" data-id="14" data-title="Gram Laptop" data-price="1399" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (3).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.12 AM (3).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$1,399</span>
+                            <h3>Gram Laptop</h3>
+                            <p>Ultra-Light Power</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 15 -->
+                    <div class="product-item-card" data-id="15" data-title="StanbyME Speaker" data-price="499" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.13 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.13 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$499</span>
+                            <h3>StanbyME Speaker</h3>
+                            <p>Portable Sound</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 16 -->
+                    <div class="product-item-card" data-id="16" data-title="Eclair Soundbar" data-price="399" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.13 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.13 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$399</span>
+                            <h3>Eclair Soundbar</h3>
+                            <p>Compact Design</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 17 -->
+                    <div class="product-item-card" data-id="17" data-title="CineBeam Projector" data-price="2199" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM.jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM.jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$2,199</span>
+                            <h3>CineBeam Projector</h3>
+                            <p>Home Theater</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 18 -->
+                    <div class="product-item-card" data-id="18" data-title="UltraWide Monitor" data-price="749" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (1).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (1).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$749</span>
+                            <h3>UltraWide Monitor</h3>
+                            <p>Productivity Tool</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 19 -->
+                    <div class="product-item-card" data-id="19" data-title="XBOOM Bluetooth" data-price="199" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (2).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (2).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$199</span>
+                            <h3>XBOOM Bluetooth</h3>
+                            <p>Party Sound</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Product 20 -->
+                    <div class="product-item-card" data-id="20" data-title="Tone Free Earbuds" data-price="149" data-img="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (3).jpeg">
+                        <div class="item-visual">
+                            <img src="upload/WhatsApp Image 2026-05-04 at 12.06.14 AM (3).jpeg" alt="LG Product">
+                        </div>
+                        <div class="item-meta">
+                            <span class="price-tag">$149</span>
+                            <h3>Tone Free Earbuds</h3>
+                            <p>Crystal Clear</p>
+                            <button class="lg-btn-primary view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail Modal -->
+        <div class="modal-overlay" id="product-modal">
+            <div class="modal-content glass">
+                <button class="close-modal">&times;</button>
+                <div class="modal-grid">
+                    <div class="modal-image">
+                        <img id="modal-img" src="" alt="">
+                    </div>
+                    <div class="modal-info">
+                        <h2 id="modal-title">Product Name</h2>
+                        <p class="modal-price" id="modal-price">$0</p>
+                        <p class="modal-desc">Innovation that breathes life into your home. This LG premium product features advanced technology and sleek design for an unparalleled experience.</p>
+                        
+                        <div class="quantity-selector">
+                            <label>Quantity:</label>
+                            <div class="qty-controls">
+                                <button id="qty-minus">-</button>
+                                <span id="qty-value">1</span>
+                                <button id="qty-plus">+</button>
+                            </div>
+                        </div>
+                        
+                        <button class="lg-btn-primary confirm-btn" id="add-to-cart-btn">Confirm & Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Cart Button -->
+        <button class="floating-cart-btn" id="open-cart-btn">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-count">0</span>
+        </button>
+
+        <!-- Cart Modal -->
+        <div class="modal-overlay" id="cart-modal">
+            <div class="modal-content cart-modal-content glass">
+                <button class="close-modal">&times;</button>
+                <h2 class="cart-title">Your <span>Cart</span></h2>
+                <div class="cart-body">
+                    <div class="cart-items" id="cart-items-list">
+                        <!-- Items will be injected here -->
+                    </div>
+                    <div class="cart-summary">
+                        <div class="summary-line"><span>Subtotal</span> <span id="cart-total">$0</span></div>
+                        <div class="summary-line"><span>Shipping</span> <span>Free</span></div>
+                        <div class="total-line"><span>Total</span> <span id="cart-final-total">$0</span></div>
+                    </div>
+                    
+                    <form class="checkout-form" id="checkout-form">
+                        <h3>Delivery Details</h3>
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required id="cust-name">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required id="cust-phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Address" required id="cust-address"></textarea>
+                        </div>
+                        <button type="submit" class="lg-btn-primary full-btn">Confirm Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <div class="nav-logo">
+                        <span class="logo-text">LG <span>Store</span></span>
+                    </div>
+                    <p>Innovation for a Better Life. We provide cutting-edge technology that enhances your daily experiences.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">OLED TVs</a></li>
+                        <li><a href="#">Refrigerators</a></li>
+                        <li><a href="#">Washing Machines</a></li>
+                        <li><a href="#">Monitors</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Product Support</a></li>
+                        <li><a href="#">Manuals</a></li>
+                        <li><a href="#">Register Product</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About LG</h4>
+                    <ul>
+                        <li><a href="#">Our Brand</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LG Store. All rights reserved. Life's Good.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
